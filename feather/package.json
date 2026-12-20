@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "kind": "board",
+  "id": "feather",
+  "version": "0.1.0",
+  "name": "Feather weather display"
+}
