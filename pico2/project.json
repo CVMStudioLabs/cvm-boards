@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "board": "sim-pico2",
+  "source": "main.c",
+  "devices": {
+    "tmp102": "0.1.0",
+    "ssd1306": "0.1.0"
+  },
+  "pins": [],
+  "requires": [
+    "CVM_DELAY_MS",
+    "CVM_I2C_RECEIVE",
+    "CVM_I2C_SEND"
+  ],
+  "trace": "thermometer.trace",
+  "build": {
+    "libraries": [
+      "peripherals",
+      "fixed"
+    ]
+  },
+  "oled_address": 61
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "board": "sim-f446re",
+  "source": "main.c",
+  "devices": {},
+  "pins": [],
+  "requires": [
+    "CVM_DELAY_MS",
+    "CVM_GPIO_TOGGLE"
+  ],
+  "trace": null,
+  "build": {
+    "libraries": [
+      "peripherals"
+    ]
+  }
+}

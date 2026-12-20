@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "kind": "board",
+  "id": "pico2",
+  "version": "0.1.0",
+  "name": "Pico 2 thermometer"
+}
